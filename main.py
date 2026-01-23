@@ -14,7 +14,6 @@ def main():
         log_state()
         game_clock.tick(60)
         dt = game_clock.tick(60) / 1000
-        print(dt)
         for event in pygame.event.get():
             if event.type ==pygame.QUIT:
                 return
