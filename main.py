@@ -37,7 +37,9 @@ def main():
         game_clock.tick(60)
         dt = game_clock.tick(60) / 1000
         screen.fill("black")
+        
         updatable.update(dt)
+
         for object in drawable:
             object.draw(screen)
 
